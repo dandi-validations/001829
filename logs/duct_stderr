@@ -1,0 +1,51 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:45:08,485 [    INFO] Validating 18 files
+2026-12-16 02:45:17,439 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:17,534 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:17,955 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:18,205 [    INFO] [1/18] Imaging/FM4-64_1.nwb: 4 issues
+2026-12-16 02:45:18,280 [    INFO] [2/18] Imaging/Captured_1.nwb: 4 issues
+2026-12-16 02:45:18,896 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:19,013 [    INFO] [3/18] Imaging/test_dual_fluorophore_example.nwb: 5 issues
+2026-12-16 02:45:19,798 [    INFO] [4/18] Electrophysiology/2026_10_20_SBR_Test2ChData.nwb: 3 issues
+2026-12-16 02:45:19,918 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:20,375 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:20,454 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:20,823 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:45:21,385 [    INFO] [5/18] Electrophysiology/sbr_20130401cSel_2ch12blk.nwb: 3 issues
+2026-12-16 02:45:22,047 [    INFO] [6/18] Electrophysiology/2026_07_28_EKM_injected150PHP.nwb: 3 issues
+2026-12-16 02:45:22,347 [    INFO] [7/18] Electrophysiology/2026_09_15_EKM_injectedPHP.nwb: 3 issues
+2026-12-16 02:45:22,460 [    INFO] [8/18] Electrophysiology/2026_06_17_EKM_125PHP.nwb: 3 issues
+2026-12-16 02:45:23,335 [    INFO] [9/18] Electrophysiology/2026_07_15_EKM_NEO3mM.nwb: 3 issues
+2026-12-16 02:45:24,526 [    INFO] [10/18] Electrophysiology/2026_07_22_EKM_5Hz_PHP.nwb: 3 issues
+2026-12-16 02:45:25,610 [    INFO] [11/18] Electrophysiology/011226_Experiment1_MN.nwb: 3 issues
+2026-12-16 02:45:26,630 [    INFO] [12/18] Electrophysiology/2026_06_12_EKM_125PHP.nwb: 3 issues
+2026-12-16 02:45:28,943 [    INFO] [13/18] Electrophysiology/2026_09_8_EKM_injected150PHP.nwb: 3 issues
+2026-12-16 02:45:29,131 [    INFO] [14/18] Electrophysiology/2026_07_24_EKM_injected150PHP.nwb: 3 issues
+2026-12-16 02:45:30,613 [    INFO] [15/18] Electrophysiology/2026_06_10_EKM_125PHP.nwb: 3 issues
+2026-12-16 02:45:31,871 [    INFO] [16/18] Electrophysiology/2026_07_13_EKM_NEO1mM_125PHP.nwb: 3 issues
+2026-12-16 02:45:31,944 [    INFO] [17/18] Electrophysiology/2026_06_23_EKM_125PHP.nwb: 3 issues
+2026-12-16 02:45:34,894 [    INFO] [18/18] Electrophysiology/2026_07_21_EKM_NEO1mM,3mM_125PHP.nwb: 3 issues
+2026-12-16 02:45:35,940 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 76
+By severity:
+  ERROR: 39
+  WARNING: 19
+  INFO: 18
+By validator:
+  dandi: 54
+  nwbinspector: 22
+By standard:
+  DANDI-LAYOUT: 54
+  N/A: 22
+2026-12-16 02:45:35,940 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.45.06Z-4001.log
+2026-12-16 02:45:36,537 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.45.36Z-9733.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

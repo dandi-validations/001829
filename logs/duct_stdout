@@ -1,0 +1,58 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001829 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/011226_Experiment1_MN.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Imaging/Captured_1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_10_20_SBR_Test2ChData.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/sbr_20130401cSel_2ch12blk.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Imaging/FM4-64_1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_09_15_EKM_injectedPHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Imaging/test_dual_fluorophore_example.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_09_8_EKM_injected150PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_06_10_EKM_125PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_06_12_EKM_125PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_06_17_EKM_125PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_06_23_EKM_125PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_07_13_EKM_NEO1mM_125PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_07_15_EKM_NEO3mM.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_07_21_EKM_NEO1mM,3mM_125PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_07_22_EKM_5Hz_PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_07_24_EKM_injected150PHP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001829/Electrophysiology/2026_07_28_EKM_injected150PHP.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 18)
+Registered 18 of 18 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001829 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001829/001829/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001829/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
